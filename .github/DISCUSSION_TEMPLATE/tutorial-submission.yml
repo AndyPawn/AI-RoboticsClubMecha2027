@@ -76,8 +76,8 @@ body:
   - type: textarea
     id: part_a_other
     attributes:
-      label: A1b · If you chose Other, what part is it?
-      description: What it does, why the wheel module needs it, and the key requirements you designed to (sizes in mm, clearances, mounting).
+      label: "A1b · Only if you chose Other in A1 (optional): what part is it?"
+      description: Leave blank if you built A, B or C. Otherwise say what the part does, why the wheel module needs it, and the key requirements you designed to (sizes in mm, clearances, mounting).
 
   - type: textarea
     id: part_a_files
