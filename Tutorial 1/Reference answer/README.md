@@ -1,6 +1,6 @@
 # Tutorial 1 reference submission
 
-This is a worked reference answer for the Tutorial 1 submission form (GitHub Discussions, category *Tutorial submission*). It is posted as [discussion 9](https://github.com/AndyPawn/AI-RoboticsClubMecha2027/discussions/9). The sections follow the form fields in order, so each block can be pasted into the matching field.
+This is a worked reference answer for the Tutorial 1 submission form (GitHub Discussions, category *Tutorial submission*). It is posted as [discussion 9](https://github.com/PolyU-FENG-AI-Robotics-Club/AI-RoboticsClubMecha2027/discussions/9). The sections follow the form fields in order, so each block can be pasted into the matching field.
 
 Files in this folder:
 
