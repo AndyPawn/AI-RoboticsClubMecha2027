@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="50" viewBox="0 -3 160 50">
+  <title>Tutorial files</title>
+  <rect x=".5" y=".5" width="159" height="43" rx="8" fill="#122b44" stroke="#38546e"/>
+  <path d="M21 17a2 2 0 0 1 2-2h5l2.5 3H38a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H23a2 2 0 0 1-2-2ZM21 21h19" stroke="#91d1ff" stroke-width="1.7" fill="none" stroke-linejoin="round"/>
+  <text x="95" y="27" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#fff">Tutorial files</text>
+</svg>
