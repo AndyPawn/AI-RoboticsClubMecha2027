@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+._*
+
+# FreeCAD backups
+*.FCBak
+*.FCStd1
+
+# Office lock files
+~$*

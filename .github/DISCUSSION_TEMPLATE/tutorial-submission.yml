@@ -60,7 +60,7 @@ body:
       value: |
         ---
         ## Part A · Build-off — add the part the wheel module still needs
-        Start from `Tutorial 1/Wheel Module Parts/` (Chassis Plate, Motor Bracket, Wheel). Build **one** part with FreeCAD + MCP, using **at most six prompts**.
+        Start from `Tutorial 1/Wheel Module Parts/` (Chassis Plate, Motor Bracket, Wheel). Build **one** part with FreeCAD + MCP.
 
   - type: dropdown
     id: part_a_choice
@@ -70,7 +70,14 @@ body:
         - "A — Wheel guard (3 mm bent plate over the tyre, ≥5 mm tyre clearance, bolts to the 20 mm plate grid)"
         - "B — Battery tray (holds a 140 × 45 × 30 mm pack with 1 mm clearance, two strap slots, clears the motor)"
         - "C — Sky-cube finger (one gripper jaw for a 200 mm cube that may be 210 mm, 2 mm pocket for a TPU pad)"
+        - Other (describe below)
         - Not submitting Part A in this post
+
+  - type: textarea
+    id: part_a_other
+    attributes:
+      label: A1b · If you chose Other, what part is it?
+      description: What it does, why the wheel module needs it, and the key requirements you designed to (sizes in mm, clearances, mounting).
 
   - type: textarea
     id: part_a_files
@@ -82,8 +89,8 @@ body:
   - type: textarea
     id: part_a_prompts
     attributes:
-      label: A3 · Prompt log (≤6 prompts, in order)
-      description: Paste the prompts exactly as you sent them. Mark correction prompts with ⚠️. Each correction costs −1.
+      label: A3 · Prompt log
+      description: Paste the prompts in the order you sent them. Mark any prompt that corrected an earlier result with ⚠️.
       render: text
       placeholder: |
         1. Create body WheelGuard. On the XZ plane sketch …
@@ -93,21 +100,21 @@ body:
   - type: textarea
     id: part_a_lesson
     attributes:
-      label: A4 · Which prompt needed a correction, and which number was missing?
-      description: The question from slide 21. Be specific. "It went wrong" is not an answer.
+      label: A4 · What did you have to correct, and which number was missing?
+      description: Be specific. "It went wrong" is not an answer.
 
   - type: textarea
     id: part_a_proof
     attributes:
-      label: A5 · Proof checks (+1 per check passed)
-      description: Measured values reported by the tool, not values you typed in.
+      label: A5 · Proof checks
+      description: Measured values reported by the tool, not values you typed in. Adapt the rows to your part.
       value: |
         | Check | Requirement | Measured | Pass? |
         |---|---|---|---|
-        | Key clearance (tyre / pack / cube) | | mm | |
+        | Key clearance | | mm | |
         | Interference with every module part | 0 mm³ | mm³ | |
-        | Mounting holes on the 20 mm plate grid | yes | | |
-        | Worst case (210 mm cube / 10 mm bracket slide) | | | |
+        | Mounting matches the 20 mm plate grid | yes | | |
+        | Worst case (e.g. 210 mm cube, 10 mm bracket slide) | | | |
 
   # ───────────── Part B ─────────────
   - type: markdown
