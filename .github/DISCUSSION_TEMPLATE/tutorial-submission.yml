@@ -1,0 +1,209 @@
+title: "[T1][Group __] <one-line pitch of your design>"
+labels: ["tutorial-1"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Tutorial 1 submission · 第一讲作业提交
+
+        Read the brief first: [Week1/README.md](https://github.com/AndyPawn/AI-RoboticsClubMecha2027/blob/main/Week1/README.md).
+
+        **Your goal is to convince the other groups that your design is the one to build.**
+        The pitch section (🎯) is scored as heavily as the model itself. Every claim needs evidence: a number, a screenshot or a rule reference.
+
+        **Attaching files:** forms have no upload button. Drag files into any text box below.
+        - `.FCStd` → zip it first (`.zip`, max 25 MB)
+        - Screenshots and sketches → `.png` / `.jpg`
+
+        One post per group. If you need to change something later, edit the post. Do not post again.
+
+  # ───────────── Basic info ─────────────
+  - type: input
+    id: group
+    attributes:
+      label: Group number / name · 组号
+      placeholder: "Group 3 — Team Garuda"
+    validations:
+      required: true
+
+  - type: textarea
+    id: members
+    attributes:
+      label: Members and roles · 成员与分工
+      description: Use the six-person role table. Put the leader first and say who did which part of this submission.
+      value: |
+        | Role | Name | What they did in this submission |
+        |---|---|---|
+        | 1 TR structure (leader?) | | |
+        | 2 BR structure | | |
+        | 3 TR control | | |
+        | 4 BR control | | |
+        | 5 Software | | |
+        | 6 AI | | |
+    validations:
+      required: true
+
+  - type: dropdown
+    id: scope
+    attributes:
+      label: What are you submitting? · 提交内容
+      options:
+        - Part A + Part B (complete)
+        - Part A only (build-off) — Part B (TR/BR design presentation) to follow
+        - Part B only (TR/BR design presentation) — Part A already posted
+    validations:
+      required: true
+
+  # ───────────── Part A ─────────────
+  - type: markdown
+    attributes:
+      value: |
+        ---
+        ## Part A · Build-off — add the part the wheel module still needs
+        Start from `Week1/Wheel Module Parts/` (Chassis Plate, Motor Bracket, Wheel). Build **one** part with FreeCAD + MCP, using **at most six prompts**.
+
+  - type: dropdown
+    id: part_a_choice
+    attributes:
+      label: A1 · Which part did you build?
+      options:
+        - "A — Wheel guard (3 mm bent plate over the tyre, ≥5 mm tyre clearance, bolts to the 20 mm plate grid)"
+        - "B — Battery tray (holds a 140 × 45 × 30 mm pack with 1 mm clearance, two strap slots, clears the motor)"
+        - "C — Sky-cube finger (one gripper jaw for a 200 mm cube that may be 210 mm, 2 mm pocket for a TPU pad)"
+        - Not submitting Part A in this post
+
+  - type: textarea
+    id: part_a_files
+    attributes:
+      label: A2 · Model files and screenshots
+      description: "Drag in: (1) a zip of the editable .FCStd module, including your new part; (2) ≥2 screenshots: your part on its own, and the assembled module."
+      placeholder: Drag the .zip and the images here…
+
+  - type: textarea
+    id: part_a_prompts
+    attributes:
+      label: A3 · Prompt log (≤6 prompts, in order)
+      description: Paste the prompts exactly as you sent them. Mark correction prompts with ⚠️. Each correction costs −1.
+      render: text
+      placeholder: |
+        1. Create body WheelGuard. On the XZ plane sketch …
+        2. …
+        ⚠️ 3. (correction) The bend radius should be …
+
+  - type: textarea
+    id: part_a_lesson
+    attributes:
+      label: A4 · Which prompt needed a correction, and which number was missing?
+      description: The question from slide 21. Be specific. "It went wrong" is not an answer.
+
+  - type: textarea
+    id: part_a_proof
+    attributes:
+      label: A5 · Proof checks (+1 per check passed)
+      description: Measured values reported by the tool, not values you typed in.
+      value: |
+        | Check | Requirement | Measured | Pass? |
+        |---|---|---|---|
+        | Key clearance (tyre / pack / cube) | | mm | |
+        | Interference with every module part | 0 mm³ | mm³ | |
+        | Mounting holes on the 20 mm plate grid | yes | | |
+        | Worst case (210 mm cube / 10 mm bracket slide) | | | |
+
+  # ───────────── Part B ─────────────
+  - type: markdown
+    attributes:
+      value: |
+        ---
+        ## Part B · TR/BR design presentation (whole group)
+        What slide 25 asks you to bring to the concept check. Hand sketches are fine, as long as they are annotated with the rule and the field height.
+
+  - type: textarea
+    id: part_b_sketches
+    attributes:
+      label: B1 · Annotated TR and BR sketches
+      description: Label every mechanism with the task it does, the rule that decides whether it counts, and the field height it works at (0 / 500 / 600 / 900 / 1,700 mm).
+      placeholder: Drag images here and add one line under each…
+
+  - type: textarea
+    id: part_b_transfer
+    attributes:
+      label: B2 · Shared transfer drawing (area H, 1,000 × 1,000 mm at +600 mm)
+      description: How do TR and BR meet? Show the unload order (Earth first, then Sky after BR clears the area) and how BR supports the Mustika ball before TR lets go.
+
+  - type: textarea
+    id: part_b_mass_cost
+    attributes:
+      label: B3 · First mass and cost estimates
+      description: "Total for both robots, including batteries, in-match cables and manual operating devices, must be ≤60 kg. Cost = quantity × price. Mark unquoted prices as TBQ."
+      value: |
+        | Subsystem | Robot | Mass (kg) | Make / buy / reuse | Qty × price (HK$) | Quote status |
+        |---|---|---|---|---|---|
+        | Chassis | TR | | | | |
+        | Lift / mast | BR | | | | |
+        | | | | | | |
+        | **Total** | | **/ 60** | | | |
+
+  - type: textarea
+    id: part_b_risk
+    attributes:
+      label: B4 · Riskiest open assumption
+      description: Which assumption, if wrong, would sink the concept? How and when will you test it, and who owns the test?
+
+  # ───────────── Pitch ─────────────
+  - type: markdown
+    attributes:
+      value: |
+        ---
+        ## 🎯 The pitch · 说服大家选你的设计
+        Reviewers score this section. Write it for a sceptical engineer from another group.
+
+  - type: input
+    id: pitch_line
+    attributes:
+      label: P1 · One-sentence pitch
+      placeholder: "Our BR stacks a 945 mm tower without re-gripping, so it saves ~8 s per tower."
+    validations:
+      required: true
+
+  - type: textarea
+    id: highlights
+    attributes:
+      label: P2 · Three highlights, each with evidence
+      description: A highlight without evidence (a number, a screenshot, a rule clause, a cost line) scores 0.
+      value: |
+        1. **Highlight:**
+           **Evidence:**
+        2. **Highlight:**
+           **Evidence:**
+        3. **Highlight:**
+           **Evidence:**
+    validations:
+      required: true
+
+  - type: textarea
+    id: comparison
+    attributes:
+      label: P3 · Why this concept and not your alternative?
+      description: Same load, same pose, same success condition (slide 24). Name the alternative you rejected and the number that decided it.
+    validations:
+      required: true
+
+  - type: textarea
+    id: weaknesses
+    attributes:
+      label: P4 · Known weaknesses, and what would make you switch
+      description: Honest weaknesses make a pitch more convincing, not less. What test result would make you drop this concept?
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Before you post
+      options:
+        - label: We checked every mechanism against the ABU Robocon 2027 rulebook V1.1 and the field appendix.
+          required: true
+        - label: Our CAD files are editable (no exported meshes only).
+          required: true
+        - label: Each member will review at least 2 other groups' submissions and answer every question asked on ours.
+          required: true
