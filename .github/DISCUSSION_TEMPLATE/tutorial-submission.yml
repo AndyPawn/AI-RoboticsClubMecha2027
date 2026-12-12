@@ -4,9 +4,9 @@ body:
   - type: markdown
     attributes:
       value: |
-        ## Tutorial 1 submission · 第一讲作业提交
+        ## Tutorial 1 submission
 
-        Read the brief first: [Week1/README.md](https://github.com/AndyPawn/AI-RoboticsClubMecha2027/blob/main/Week1/README.md).
+        Course materials: [Tutorial 1 folder](https://github.com/AndyPawn/AI-RoboticsClubMecha2027/tree/main/Tutorial%201) (the build-off brief is slide 21 of the 3D Field Workshop deck).
 
         **Your goal is to convince the other groups that your design is the one to build.**
         The pitch section (🎯) is scored as heavily as the model itself. Every claim needs evidence: a number, a screenshot or a rule reference.
@@ -21,7 +21,7 @@ body:
   - type: input
     id: group
     attributes:
-      label: Group number / name · 组号
+      label: Group number / name
       placeholder: "Group 3 — Team Garuda"
     validations:
       required: true
@@ -29,7 +29,7 @@ body:
   - type: textarea
     id: members
     attributes:
-      label: Members and roles · 成员与分工
+      label: Members and roles
       description: Use the six-person role table. Put the leader first and say who did which part of this submission.
       value: |
         | Role | Name | What they did in this submission |
@@ -46,7 +46,7 @@ body:
   - type: dropdown
     id: scope
     attributes:
-      label: What are you submitting? · 提交内容
+      label: What are you submitting?
       options:
         - Part A + Part B (complete)
         - Part A only (build-off) — Part B (TR/BR design presentation) to follow
@@ -60,7 +60,7 @@ body:
       value: |
         ---
         ## Part A · Build-off — add the part the wheel module still needs
-        Start from `Week1/Wheel Module Parts/` (Chassis Plate, Motor Bracket, Wheel). Build **one** part with FreeCAD + MCP, using **at most six prompts**.
+        Start from `Tutorial 1/Wheel Module Parts/` (Chassis Plate, Motor Bracket, Wheel). Build **one** part with FreeCAD + MCP, using **at most six prompts**.
 
   - type: dropdown
     id: part_a_choice
@@ -154,7 +154,7 @@ body:
     attributes:
       value: |
         ---
-        ## 🎯 The pitch · 说服大家选你的设计
+        ## 🎯 The pitch: convince everyone to build your design
         Reviewers score this section. Write it for a sceptical engineer from another group.
 
   - type: input
