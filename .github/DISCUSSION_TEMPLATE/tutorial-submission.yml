@@ -49,8 +49,8 @@ body:
       label: What are you submitting? · 提交内容
       options:
         - Part A + Part B (complete)
-        - Part A only (build-off) — Part B to follow
-        - Part B only (concept pack) — Part A already posted
+        - Part A only (build-off) — Part B (TR/BR design presentation) to follow
+        - Part B only (TR/BR design presentation) — Part A already posted
     validations:
       required: true
 
@@ -114,7 +114,7 @@ body:
     attributes:
       value: |
         ---
-        ## Part B · Group concept pack (TR + BR)
+        ## Part B · TR/BR design presentation (whole group)
         What slide 25 asks you to bring to the concept check. Hand sketches are fine, as long as they are annotated with the rule and the field height.
 
   - type: textarea

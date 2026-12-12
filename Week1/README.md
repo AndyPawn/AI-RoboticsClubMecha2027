@@ -3,16 +3,12 @@
 > **ABU Robocon 2027 — The Pursuit of Mustika Nusantara** · PolyU AI & Robotics Club, mechanical track
 
 <p align="center">
-  <a href="https://github.com/AndyPawn/AI-RoboticsClubMecha2027/discussions/new?category=tutorial-1-submissions"><b>📮 Submit Tutorial 1 · 提交作业</b></a>
+  <a href="https://github.com/AndyPawn/AI-RoboticsClubMecha2027/discussions/new?category=tutorial-submission"><b>📮 Submit Tutorial 1 · 提交作业</b></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/AndyPawn/AI-RoboticsClubMecha2027/discussions/categories/tutorial-1-submissions"><b>👀 See all submissions and review them · 查看与互评</b></a>
+  <a href="https://github.com/AndyPawn/AI-RoboticsClubMecha2027/discussions/categories/tutorial-submission"><b>👀 See all submissions and review them · 查看与互评</b></a>
 </p>
 
-| Deadline | What | |
-|---|---|---|
-| **Sat 2 Jan 2027, 23:59** | Post your group submission (Part A + Part B + pitch) | ⏳ |
-| **Thu 7 Jan 2027, 23:59** | Peer reviews done; every question on your post answered | 💬 |
-| **Sat 9 Jan 2027** | Full online review: the most-upvoted pitches present first | 🏆 |
+> 🗓️ **Suggested deadline (not compulsory): Sat 19 Dec 2026.** This covers both the Tutorial 1 build-off and the TR/BR design presentation. Late posts are still welcome and still get reviewed.
 
 ---
 
@@ -70,7 +66,7 @@ Rules, as in class:
 
 **Deliver:** zipped editable `.FCStd`, 2 or more screenshots, the prompt log, the correction you needed and the number that was missing, and the measured proof checks.
 
-### Part B · Concept pack *(whole group)*
+### Part B · TR/BR design presentation *(whole group)*
 
 What slide 25 asks you to bring to the concept check:
 
@@ -92,7 +88,7 @@ In the real competition only one design gets built. Your post has to make a scep
 
 ## 3 · How to submit
 
-1. Click **[📮 Submit Tutorial 1](https://github.com/AndyPawn/AI-RoboticsClubMecha2027/discussions/new?category=tutorial-1-submissions)**. You need a GitHub account with access to this repository.
+1. Click **[📮 Submit Tutorial 1](https://github.com/AndyPawn/AI-RoboticsClubMecha2027/discussions/new?category=tutorial-submission)**. You need a GitHub account with access to this repository.
 2. Title: `[T1][Group 3] <your one-line pitch>`.
 3. Fill in every section. **Attach files by dragging them into a text box:** zip `.FCStd` files first (max 25 MB); images go in directly.
 4. Post. **One post per group.** To change something, click `···` → *Edit* on your post. Do not post again.
@@ -122,8 +118,8 @@ Rules:
 
 - **Be specific.** "Looks good" is not a review. Point to a number, a sketch or a rule.
 - **Ask the hard question.** The best reviews find the one assumption that could break the design.
-- **Authors must answer every question** on their post before **7 Jan**. Defending your design is part of persuading.
-- **Vote:** ⬆️ upvote the submissions you would actually build. Do not upvote your own group's post. The most-upvoted pitches open the 9 Jan review.
+- **Authors must answer every question** on their post. Defending your design is part of persuading.
+- **Vote:** ⬆️ upvote the submissions you would actually build. Do not upvote your own group's post.
 
 ---
 

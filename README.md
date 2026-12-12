@@ -3,18 +3,18 @@
 Training materials for the **PolyU AI & Robotics Club** mechanical track, preparing for **ABU Robocon 2027 — The Pursuit of Mustika Nusantara**.
 
 <p align="center">
-  <a href="https://github.com/AndyPawn/AI-RoboticsClubMecha2027/discussions/new?category=tutorial-1-submissions"><b>📮 Submit Tutorial 1</b></a>
+  <a href="https://github.com/AndyPawn/AI-RoboticsClubMecha2027/discussions/new?category=tutorial-submission"><b>📮 Submit Tutorial 1</b></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/AndyPawn/AI-RoboticsClubMecha2027/discussions/categories/tutorial-1-submissions"><b>💬 Review other groups</b></a>
+  <a href="https://github.com/AndyPawn/AI-RoboticsClubMecha2027/discussions/categories/tutorial-submission"><b>💬 Review other groups</b></a>
   &nbsp;·&nbsp;
   <a href="./Week1/README.md"><b>📄 Tutorial 1 brief</b></a>
 </p>
 
 ## Tutorials
 
-| Week | Topic | Brief and materials | Assignment | Due |
+| Week | Topic | Brief and materials | Assignment | Suggested deadline |
 |---|---|---|---|---|
-| 1 | AI-assisted CAD (FreeCAD + MCP) and the two-robot concept | [Week1/](./Week1/README.md) | Build-off part + TR/BR concept pack + pitch | **2 Jan 2027** (reviews by 7 Jan) |
+| 1 | AI-assisted CAD (FreeCAD + MCP) and the two-robot concept | [Week1/](./Week1/README.md) | Build-off part + TR/BR design presentation + pitch | **19 Dec 2026** (not compulsory) |
 
 ## How assignments work here
 
