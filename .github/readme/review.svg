@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="50" viewBox="0 -3 160 50">
+  <title>Review designs</title>
+  <rect x=".5" y=".5" width="159" height="43" rx="8" fill="#122b44" stroke="#38546e"/>
+  <path d="M16 17a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3h-9l-6 4ZM21 19h8m-8 4h5" stroke="#91d1ff" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="94" y="27" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#fff">Review designs</text>
+</svg>
